@@ -1,0 +1,40 @@
+.register-card {
+  width: 380px;
+  max-width: calc(100vw - 32px);
+}
+
+.register-subtitle {
+  margin: -16px 0 24px;
+  color: #666;
+  font-size: 15px;
+}
+
+.input-group-select {
+  text-align: left;
+  gap: 8px;
+}
+
+.role-label {
+  font-size: 13px;
+  color: #555;
+  white-space: nowrap;
+}
+
+.input-group-select select {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+  cursor: pointer;
+}
+
+.auth-link {
+  color: #667eea;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.auth-link:hover {
+  text-decoration: underline;
+}
